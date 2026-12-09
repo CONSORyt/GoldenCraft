@@ -1,0 +1,26 @@
+{
+  "name": "GoldenCraft — Minecraft SMP",
+  "short_name": "GoldenCraft",
+  "description": "Долгосрочный Minecraft SMP на Paper 1.21.11 без приватов и страховки.",
+  "lang": "ru",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#060607",
+  "theme_color": "#060607",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/img/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

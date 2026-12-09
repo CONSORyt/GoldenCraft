@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Служебные и архивные файлы не индексируются
+Disallow: /404.html
+Disallow: /downloads/
+Disallow: /mods/legacy-forge-1.20.1/
+
+Sitemap: https://goldencraft.fun/sitemap.xml
