@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Иллюстрация первого сезона GoldenCraft">
+  <defs>
+    <linearGradient id="s1sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#061014"/>
+      <stop offset=".45" stop-color="#0c1c1c"/>
+      <stop offset=".72" stop-color="#24301f"/>
+      <stop offset="1" stop-color="#0a0b08"/>
+    </linearGradient>
+    <radialGradient id="s1sun" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ffe1a0" stop-opacity=".9"/>
+      <stop offset=".35" stop-color="#d7b263" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#d7b263" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="s1far" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b2a24"/>
+      <stop offset="1" stop-color="#0a100d"/>
+    </linearGradient>
+    <linearGradient id="s1mid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#132019"/>
+      <stop offset="1" stop-color="#080c09"/>
+    </linearGradient>
+    <linearGradient id="s1river" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a3b36"/>
+      <stop offset="1" stop-color="#0a1211"/>
+    </linearGradient>
+    <linearGradient id="s1fog" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#cfe0c2" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#cfe0c2" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#cfe0c2" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="s1vig" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#000" stop-opacity=".3"/>
+      <stop offset=".5" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".82"/>
+    </linearGradient>
+    <pattern id="s1grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#d9e8c8" stroke-opacity=".05" stroke-width="1"/>
+    </pattern>
+    <filter id="s1soft"><feGaussianBlur stdDeviation="22"/></filter>
+    <filter id="s1soft2"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="s1win" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#s1sky)"/>
+  <rect width="1200" height="800" fill="url(#s1grid)"/>
+
+  <circle cx="280" cy="250" r="190" fill="url(#s1sun)"/>
+  <circle cx="280" cy="250" r="42" fill="#ffe6b3" opacity=".8" filter="url(#s1soft2)"/>
+
+  <g fill="#dfe9cf" opacity=".16">
+    <rect x="90" y="120" width="180" height="9"/>
+    <rect x="130" y="109" width="90" height="9"/>
+    <rect x="760" y="160" width="240" height="9"/>
+    <rect x="830" y="149" width="120" height="9"/>
+  </g>
+
+  <!-- far hills -->
+  <path d="M0 520 L0 490 L80 490 L80 460 L160 460 L160 430 L240 430 L240 400 L320 400 L320 430 L400 430 L400 460 L480 460 L480 430 L560 430 L560 400 L640 400 L640 430 L720 430 L720 460 L800 460 L800 430 L880 430 L880 400 L960 400 L960 430 L1040 430 L1040 460 L1120 460 L1120 490 L1200 490 L1200 800 L0 800 Z" fill="url(#s1far)"/>
+
+  <!-- mid hills -->
+  <path d="M0 600 L0 570 L140 570 L140 545 L280 545 L280 575 L420 575 L420 545 L560 545 L560 520 L700 520 L700 550 L840 550 L840 575 L980 575 L980 550 L1120 550 L1120 575 L1200 575 L1200 800 L0 800 Z" fill="url(#s1mid)"/>
+
+  <!-- river -->
+  <path d="M520 800 L560 700 L610 640 L700 600 L800 585 L900 590 L1000 610 L1200 650 L1200 800 Z" fill="url(#s1river)" opacity=".85"/>
+  <g fill="#b9cbb3" opacity=".12">
+    <rect x="700" y="640" width="90" height="3"/>
+    <rect x="760" y="670" width="120" height="3"/>
+    <rect x="680" y="705" width="70" height="3"/>
+    <rect x="820" y="730" width="140" height="3"/>
+  </g>
+
+  <!-- small blocky house -->
+  <g transform="translate(790 505)">
+    <rect x="0" y="0" width="110" height="78" fill="#191712"/>
+    <rect x="-6" y="78" width="122" height="8" fill="#0b0c08"/>
+    <path d="M-10 0 L55 -46 L120 0 Z" fill="#241f17"/>
+    <rect x="18" y="26" width="20" height="20" fill="#ffd98a" filter="url(#s1win)"/>
+    <rect x="72" y="26" width="20" height="20" fill="#ffd98a" filter="url(#s1win)"/>
+    <rect x="45" y="48" width="20" height="30" fill="#070806"/>
+    <rect x="86" y="-20" width="8" height="24" fill="#16140f"/>
+  </g>
+
+  <!-- trees -->
+  <g>
+    <g transform="translate(160 620) scale(1.1)">
+      <rect x="-5" y="-8" width="10" height="58" fill="#0a0c08"/>
+      <rect x="-30" y="-32" width="60" height="16" fill="#0d150d"/>
+      <rect x="-24" y="-47" width="48" height="15" fill="#101a10"/>
+      <rect x="-17" y="-61" width="34" height="14" fill="#132013"/>
+      <rect x="-10" y="-74" width="20" height="13" fill="#172617"/>
+    </g>
+    <g transform="translate(330 680) scale(.85)">
+      <rect x="-5" y="-8" width="10" height="52" fill="#0a0c08"/>
+      <rect x="-26" y="-28" width="52" height="14" fill="#0d150d"/>
+      <rect x="-20" y="-41" width="40" height="13" fill="#101a10"/>
+      <rect x="-14" y="-53" width="28" height="12" fill="#132013"/>
+      <rect x="-8" y="-64" width="16" height="11" fill="#172617"/>
+    </g>
+    <g transform="translate(1060 660) scale(1.2)">
+      <rect x="-6" y="-8" width="12" height="64" fill="#0a0c08"/>
+      <rect x="-34" y="-36" width="68" height="17" fill="#0d150d"/>
+      <rect x="-27" y="-52" width="54" height="16" fill="#101a10"/>
+      <rect x="-19" y="-67" width="38" height="15" fill="#132013"/>
+      <rect x="-11" y="-81" width="22" height="14" fill="#172617"/>
+    </g>
+  </g>
+
+  <rect x="0" y="560" width="1200" height="60" fill="url(#s1fog)" opacity=".7"/>
+  <rect x="0" y="700" width="1200" height="100" fill="#060806" opacity=".55"/>
+
+  <g fill="#e6cf8c">
+    <circle cx="620" cy="560" r="1.4" opacity=".5"/>
+    <circle cx="680" cy="600" r="1" opacity=".35"/>
+    <circle cx="930" cy="570" r="1.2" opacity=".4"/>
+    <circle cx="420" cy="640" r="1.1" opacity=".3"/>
+  </g>
+
+  <rect width="1200" height="800" fill="url(#s1vig)"/>
+</svg>

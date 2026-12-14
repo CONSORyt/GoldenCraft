@@ -1,0 +1,188 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Иллюстрация второго сезона GoldenCraft">
+  <defs>
+    <linearGradient id="s2sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#04070d"/>
+      <stop offset=".45" stop-color="#08111f"/>
+      <stop offset=".75" stop-color="#101a27"/>
+      <stop offset="1" stop-color="#07090c"/>
+    </linearGradient>
+    <radialGradient id="s2moon" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#dce9ff" stop-opacity=".9"/>
+      <stop offset=".35" stop-color="#9db6d8" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#9db6d8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="s2far" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#162033"/>
+      <stop offset="1" stop-color="#080c14"/>
+    </linearGradient>
+    <linearGradient id="s2mid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#111a28"/>
+      <stop offset="1" stop-color="#06090e"/>
+    </linearGradient>
+    <linearGradient id="s2snow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b2432"/>
+      <stop offset="1" stop-color="#070a0e"/>
+    </linearGradient>
+    <linearGradient id="s2aurora1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4fd6b0" stop-opacity="0"/>
+      <stop offset=".35" stop-color="#4fd6b0" stop-opacity=".22"/>
+      <stop offset=".65" stop-color="#7f8cff" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#7f8cff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="s2aurora2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6ee7c8" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#6ee7c8" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#6ee7c8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="s2vig" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#000" stop-opacity=".35"/>
+      <stop offset=".5" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".86"/>
+    </linearGradient>
+    <pattern id="s2grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#cfe0ff" stroke-opacity=".045" stroke-width="1"/>
+    </pattern>
+    <filter id="s2soft"><feGaussianBlur stdDeviation="24"/></filter>
+    <filter id="s2soft2"><feGaussianBlur stdDeviation="7"/></filter>
+    <filter id="s2win" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#s2sky)"/>
+  <rect width="1200" height="800" fill="url(#s2grid)"/>
+
+  <!-- aurora -->
+  <path d="M0 180 C220 80 380 260 600 150 C820 40 980 210 1200 110 L1200 300 C980 390 820 220 600 330 C380 440 220 260 0 360 Z" fill="url(#s2aurora1)" filter="url(#s2soft)" opacity=".9"/>
+  <path d="M0 250 C260 170 400 330 650 220 C900 110 1040 280 1200 200 L1200 260 C1040 340 900 170 650 280 C400 390 260 230 0 310 Z" fill="url(#s2aurora2)" filter="url(#s2soft2)" opacity=".8"/>
+
+  <!-- moon -->
+  <circle cx="930" cy="170" r="150" fill="url(#s2moon)"/>
+  <circle cx="930" cy="170" r="34" fill="#e6efff" opacity=".85" filter="url(#s2soft2)"/>
+
+  <!-- stars -->
+  <g fill="#e8f0ff">
+    <circle cx="90" cy="80" r="1.3" opacity=".6"/>
+    <circle cx="210" cy="120" r="1" opacity=".45"/>
+    <circle cx="340" cy="70" r="1.2" opacity=".5"/>
+    <circle cx="470" cy="140" r="1" opacity=".4"/>
+    <circle cx="610" cy="80" r="1.3" opacity=".55"/>
+    <circle cx="760" cy="130" r="1" opacity=".4"/>
+    <circle cx="1080" cy="90" r="1.2" opacity=".5"/>
+    <circle cx="1150" cy="210" r="1" opacity=".35"/>
+    <circle cx="540" cy="220" r="1" opacity=".3"/>
+  </g>
+
+  <!-- far mountains -->
+  <path d="M0 520 L0 490 L90 490 L90 460 L180 460 L180 430 L270 430 L270 400 L360 400 L360 430 L450 430 L450 460 L540 460 L540 430 L630 430 L630 400 L720 400 L720 430 L810 430 L810 460 L900 460 L900 430 L990 430 L990 460 L1080 460 L1080 490 L1200 490 L1200 800 L0 800 Z" fill="url(#s2far)"/>
+
+  <!-- mid ridge -->
+  <path d="M0 610 L0 585 L120 585 L120 560 L240 560 L240 585 L360 585 L360 560 L480 560 L480 535 L600 535 L600 560 L720 560 L720 585 L840 585 L840 560 L960 560 L960 585 L1080 585 L1080 610 L1200 610 L1200 800 L0 800 Z" fill="url(#s2mid)"/>
+
+  <!-- keep -->
+  <g transform="translate(700 440)">
+    <!-- base -->
+    <rect x="0" y="70" width="330" height="120" fill="#0b1017"/>
+    <rect x="0" y="70" width="330" height="10" fill="#18202b"/>
+    <!-- battlements -->
+    <g fill="#0b1017">
+      <rect x="0" y="56" width="22" height="16"/>
+      <rect x="36" y="56" width="22" height="16"/>
+      <rect x="72" y="56" width="22" height="16"/>
+      <rect x="108" y="56" width="22" height="16"/>
+      <rect x="144" y="56" width="22" height="16"/>
+      <rect x="180" y="56" width="22" height="16"/>
+      <rect x="216" y="56" width="22" height="16"/>
+      <rect x="252" y="56" width="22" height="16"/>
+      <rect x="288" y="56" width="22" height="16"/>
+    </g>
+    <!-- keep tower -->
+    <rect x="100" y="0" width="110" height="190" fill="#0d131b"/>
+    <rect x="100" y="0" width="110" height="9" fill="#1d2633"/>
+    <g fill="#0d131b">
+      <rect x="100" y="-15" width="18" height="16"/>
+      <rect x="128" y="-15" width="18" height="16"/>
+      <rect x="156" y="-15" width="18" height="16"/>
+      <rect x="184" y="-15" width="18" height="16"/>
+    </g>
+    <!-- side tower -->
+    <rect x="280" y="20" width="60" height="170" fill="#0c1118"/>
+    <rect x="274" y="6" width="72" height="14" fill="#0c1118"/>
+    <rect x="274" y="-6" width="16" height="12" fill="#0c1118"/>
+    <rect x="302" y="-6" width="16" height="12" fill="#0c1118"/>
+    <rect x="330" y="-6" width="16" height="12" fill="#0c1118"/>
+    <!-- gate -->
+    <rect x="180" y="126" width="42" height="64" fill="#04070a"/>
+    <!-- windows -->
+    <g fill="#ffcf7a" filter="url(#s2win)">
+      <rect x="120" y="40" width="8" height="12"/>
+      <rect x="180" y="58" width="8" height="12"/>
+      <rect x="120" y="92" width="8" height="12"/>
+      <rect x="180" y="106" width="8" height="12"/>
+      <rect x="40" y="100" width="7" height="11"/>
+      <rect x="70" y="120" width="7" height="11"/>
+      <rect x="250" y="104" width="7" height="11"/>
+      <rect x="300" y="70" width="7" height="11"/>
+      <rect x="318" y="110" width="7" height="11"/>
+    </g>
+    <!-- flag -->
+    <rect x="152" y="-60" width="4" height="50" fill="#151a20"/>
+    <path d="M156 -58 L192 -46 L156 -34 Z" fill="#d9b05a" opacity=".8"/>
+    <ellipse cx="165" cy="120" rx="180" ry="70" fill="#e6b34a" opacity=".05" filter="url(#s2soft)"/>
+  </g>
+
+  <!-- snow ground -->
+  <rect x="0" y="650" width="1200" height="150" fill="url(#s2snow)"/>
+  <path d="M0 690 L1200 640 L1200 800 L0 800 Z" fill="#0a0f15" opacity=".55"/>
+  <g fill="#b9c9dd" opacity=".12">
+    <rect x="80" y="700" width="180" height="4"/>
+    <rect x="360" y="680" width="240" height="4"/>
+    <rect x="760" y="700" width="160" height="4"/>
+    <rect x="980" y="670" width="140" height="4"/>
+  </g>
+
+  <!-- snow pines -->
+  <g>
+    <g transform="translate(130 690) scale(1.05)">
+      <rect x="-5" y="-8" width="10" height="54" fill="#080b0e"/>
+      <rect x="-30" y="-32" width="60" height="14" fill="#0d141b"/>
+      <rect x="-24" y="-46" width="48" height="13" fill="#111a22"/>
+      <rect x="-17" y="-60" width="34" height="12" fill="#16212b"/>
+      <rect x="-10" y="-72" width="20" height="11" fill="#1b2834"/>
+      <rect x="-24" y="-40" width="48" height="3" fill="#c8d8e8" opacity=".35"/>
+      <rect x="-17" y="-54" width="34" height="3" fill="#c8d8e8" opacity=".28"/>
+    </g>
+    <g transform="translate(300 725) scale(.8)">
+      <rect x="-4" y="-8" width="8" height="46" fill="#080b0e"/>
+      <rect x="-24" y="-28" width="48" height="12" fill="#0d141b"/>
+      <rect x="-19" y="-40" width="38" height="11" fill="#111a22"/>
+      <rect x="-13" y="-52" width="26" height="10" fill="#16212b"/>
+      <rect x="-19" y="-35" width="38" height="3" fill="#c8d8e8" opacity=".3"/>
+    </g>
+    <g transform="translate(1120 700) scale(1.15)">
+      <rect x="-6" y="-8" width="12" height="60" fill="#080b0e"/>
+      <rect x="-33" y="-36" width="66" height="15" fill="#0d141b"/>
+      <rect x="-27" y="-51" width="54" height="14" fill="#111a22"/>
+      <rect x="-20" y="-66" width="40" height="13" fill="#16212b"/>
+      <rect x="-12" y="-79" width="24" height="12" fill="#1b2834"/>
+      <rect x="-27" y="-44" width="54" height="3" fill="#c8d8e8" opacity=".35"/>
+      <rect x="-20" y="-59" width="40" height="3" fill="#c8d8e8" opacity=".28"/>
+    </g>
+  </g>
+
+  <!-- snowflakes -->
+  <g fill="#dbe8f7">
+    <circle cx="160" cy="180" r="1.4" opacity=".6"/>
+    <circle cx="260" cy="320" r="1.1" opacity=".45"/>
+    <circle cx="420" cy="250" r="1.3" opacity=".5"/>
+    <circle cx="540" cy="420" r="1" opacity=".35"/>
+    <circle cx="680" cy="300" r="1.2" opacity=".4"/>
+    <circle cx="840" cy="470" r="1" opacity=".3"/>
+    <circle cx="1020" cy="360" r="1.3" opacity=".4"/>
+    <circle cx="1140" cy="520" r="1" opacity=".3"/>
+    <circle cx="360" cy="540" r="1.1" opacity=".3"/>
+  </g>
+
+  <rect width="1200" height="800" fill="url(#s2vig)"/>
+</svg>

@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Иллюстрация третьего сезона GoldenCraft">
+  <defs>
+    <linearGradient id="s3sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#070708"/>
+      <stop offset=".4" stop-color="#12100c"/>
+      <stop offset=".66" stop-color="#2c1e0d"/>
+      <stop offset=".84" stop-color="#3a260e"/>
+      <stop offset="1" stop-color="#0a0805"/>
+    </linearGradient>
+    <radialGradient id="s3sun" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ffd98c" stop-opacity=".9"/>
+      <stop offset=".3" stop-color="#e2a63a" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#e2a63a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="s3far" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#241b12"/>
+      <stop offset="1" stop-color="#0c0906"/>
+    </linearGradient>
+    <linearGradient id="s3mid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#18120c"/>
+      <stop offset="1" stop-color="#080604"/>
+    </linearGradient>
+    <linearGradient id="s3ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#120d08"/>
+      <stop offset="1" stop-color="#060403"/>
+    </linearGradient>
+    <linearGradient id="s3vig" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#000" stop-opacity=".35"/>
+      <stop offset=".5" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".86"/>
+    </linearGradient>
+    <linearGradient id="s3fog" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d8a85a" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#d8a85a" stop-opacity=".1"/>
+      <stop offset="1" stop-color="#d8a85a" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="s3grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#f0d8a8" stroke-opacity=".05" stroke-width="1"/>
+    </pattern>
+    <filter id="s3soft"><feGaussianBlur stdDeviation="24"/></filter>
+    <filter id="s3soft2"><feGaussianBlur stdDeviation="7"/></filter>
+    <filter id="s3win" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#s3sky)"/>
+  <rect width="1200" height="800" fill="url(#s3grid)"/>
+
+  <!-- sun -->
+  <circle cx="840" cy="300" r="200" fill="url(#s3sun)"/>
+  <circle cx="840" cy="300" r="48" fill="#ffe0a0" opacity=".85" filter="url(#s3soft2)"/>
+
+  <!-- clouds -->
+  <g fill="#d7a45a" opacity=".08">
+    <rect x="100" y="170" width="240" height="10"/>
+    <rect x="150" y="158" width="120" height="10"/>
+    <rect x="600" y="220" width="200" height="8"/>
+    <rect x="660" y="210" width="100" height="8"/>
+    <rect x="940" y="150" width="180" height="9"/>
+  </g>
+
+  <!-- far mountains -->
+  <path d="M0 540 L0 510 L80 510 L80 480 L160 480 L160 450 L240 450 L240 420 L320 420 L320 450 L400 450 L400 480 L480 480 L480 450 L560 450 L560 420 L640 420 L640 450 L720 450 L720 480 L800 480 L800 450 L880 450 L880 420 L960 420 L960 450 L1040 450 L1040 480 L1120 480 L1120 510 L1200 510 L1200 800 L0 800 Z" fill="url(#s3far)"/>
+
+  <!-- mid ridge -->
+  <path d="M0 620 L0 590 L120 590 L120 565 L240 565 L240 590 L360 590 L360 565 L480 565 L480 540 L600 540 L600 565 L720 565 L720 590 L840 590 L840 565 L960 565 L960 590 L1080 590 L1080 620 L1200 620 L1200 800 L0 800 Z" fill="url(#s3mid)"/>
+
+  <!-- castle -->
+  <g transform="translate(690 390)">
+    <rect x="0" y="120" width="300" height="130" fill="#0b0906"/>
+    <rect x="0" y="120" width="300" height="10" fill="#1c160e"/>
+    <g fill="#0b0906">
+      <rect x="0" y="106" width="20" height="16"/>
+      <rect x="34" y="106" width="20" height="16"/>
+      <rect x="68" y="106" width="20" height="16"/>
+      <rect x="102" y="106" width="20" height="16"/>
+      <rect x="136" y="106" width="20" height="16"/>
+      <rect x="170" y="106" width="20" height="16"/>
+      <rect x="204" y="106" width="20" height="16"/>
+      <rect x="238" y="106" width="20" height="16"/>
+      <rect x="272" y="106" width="20" height="16"/>
+    </g>
+    <!-- keep -->
+    <rect x="90" y="30" width="120" height="220" fill="#0d0a07"/>
+    <rect x="90" y="30" width="120" height="9" fill="#1e170d"/>
+    <g fill="#0d0a07">
+      <rect x="90" y="16" width="20" height="16"/>
+      <rect x="120" y="16" width="20" height="16"/>
+      <rect x="150" y="16" width="20" height="16"/>
+      <rect x="180" y="16" width="20" height="16"/>
+    </g>
+    <!-- tower -->
+    <rect x="240" y="50" width="70" height="200" fill="#0c0906"/>
+    <rect x="234" y="36" width="82" height="16" fill="#0c0906"/>
+    <rect x="234" y="24" width="16" height="14" fill="#0c0906"/>
+    <rect x="262" y="24" width="16" height="14" fill="#0c0906"/>
+    <rect x="290" y="24" width="16" height="14" fill="#0c0906"/>
+    <!-- gate -->
+    <rect x="140" y="190" width="44" height="60" fill="#040302"/>
+    <!-- windows -->
+    <g fill="#ffd27a" filter="url(#s3win)">
+      <rect x="110" y="70" width="8" height="12"/>
+      <rect x="170" y="90" width="8" height="12"/>
+      <rect x="110" y="128" width="8" height="12"/>
+      <rect x="170" y="148" width="8" height="12"/>
+      <rect x="40" y="160" width="7" height="11"/>
+      <rect x="70" y="180" width="7" height="11"/>
+      <rect x="250" y="120" width="7" height="11"/>
+      <rect x="276" y="90" width="7" height="11"/>
+      <rect x="292" y="160" width="7" height="11"/>
+    </g>
+    <rect x="148" y="-40" width="4" height="46" fill="#18120b"/>
+    <path d="M152 -38 L188 -26 L152 -14 Z" fill="#e0b355" opacity=".85"/>
+    <ellipse cx="150" cy="190" rx="200" ry="80" fill="#e6a94a" opacity=".06" filter="url(#s3soft)"/>
+  </g>
+
+  <!-- autumn birch trees -->
+  <g>
+    <g transform="translate(160 690) scale(1.05)">
+      <rect x="-5" y="-8" width="10" height="58" fill="#14100a"/>
+      <rect x="-28" y="-34" width="56" height="16" fill="#3a2a12"/>
+      <rect x="-22" y="-50" width="44" height="15" fill="#4a3514"/>
+      <rect x="-15" y="-65" width="30" height="14" fill="#5c4218"/>
+      <rect x="-8" y="-78" width="16" height="12" fill="#6d4f1d"/>
+      <rect x="-28" y="-30" width="56" height="3" fill="#d8b266" opacity=".28"/>
+      <rect x="-22" y="-46" width="44" height="3" fill="#d8b266" opacity=".22"/>
+    </g>
+    <g transform="translate(360 730) scale(.85)">
+      <rect x="-4" y="-8" width="8" height="48" fill="#14100a"/>
+      <rect x="-24" y="-30" width="48" height="14" fill="#3a2a12"/>
+      <rect x="-18" y="-44" width="36" height="13" fill="#4a3514"/>
+      <rect x="-12" y="-57" width="24" height="12" fill="#5c4218"/>
+      <rect x="-24" y="-26" width="48" height="3" fill="#d8b266" opacity=".25"/>
+    </g>
+    <g transform="translate(1080 700) scale(1.15)">
+      <rect x="-6" y="-8" width="12" height="62" fill="#14100a"/>
+      <rect x="-32" y="-38" width="64" height="18" fill="#3a2a12"/>
+      <rect x="-26" y="-55" width="52" height="17" fill="#4a3514"/>
+      <rect x="-19" y="-71" width="38" height="16" fill="#5c4218"/>
+      <rect x="-11" y="-85" width="22" height="14" fill="#6d4f1d"/>
+      <rect x="-32" y="-34" width="64" height="3" fill="#d8b266" opacity=".28"/>
+      <rect x="-26" y="-51" width="52" height="3" fill="#d8b266" opacity=".22"/>
+    </g>
+  </g>
+
+  <!-- ground -->
+  <rect x="0" y="700" width="1200" height="100" fill="url(#s3ground)"/>
+  <g fill="#1a120a" opacity=".9">
+    <rect x="40" y="720" width="120" height="6"/>
+    <rect x="240" y="750" width="160" height="6"/>
+    <rect x="520" y="730" width="90" height="6"/>
+    <rect x="860" y="760" width="140" height="6"/>
+  </g>
+
+  <!-- fog -->
+  <rect x="0" y="620" width="1200" height="60" fill="url(#s3fog)" opacity=".8"/>
+
+  <!-- embers -->
+  <g fill="#e6b34a">
+    <circle cx="640" cy="650" r="1.6" opacity=".6"/>
+    <circle cx="700" cy="600" r="1.2" opacity=".45"/>
+    <circle cx="760" cy="680" r="1.4" opacity=".5"/>
+    <circle cx="500" cy="700" r="1.1" opacity=".35"/>
+    <circle cx="960" cy="640" r="1.2" opacity=".35"/>
+    <circle cx="1040" cy="610" r="1" opacity=".3"/>
+  </g>
+
+  <rect width="1200" height="800" fill="url(#s3vig)"/>
+</svg>
