@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#060607">
+
+  <title>Сервер — GoldenCraft</title>
+  <meta name="description" content="Характеристики сервера GoldenCraft: Minecraft 1.21.11, Paper, SMP, 30 слотов, IP mc.goldencraft.fun. Живой статус, механики и инструкция подключения.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://goldencraft.fun/server/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="GoldenCraft">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Сервер — GoldenCraft">
+  <meta property="og:description" content="Minecraft 1.21.11, Paper, SMP, 30 слотов. IP: mc.goldencraft.fun.">
+  <meta property="og:url" content="https://goldencraft.fun/server/">
+  <meta property="og:image" content="https://goldencraft.fun/assets/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Сервер — GoldenCraft">
+  <meta name="twitter:description" content="Minecraft 1.21.11, Paper, SMP, 30 слотов.">
+  <meta name="twitter:image" content="https://goldencraft.fun/assets/img/og-cover.png">
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <img class="brand-mark" src="/assets/img/logo-mark.svg" alt="" width="34" height="34">
+        <span class="brand-text"><span class="brand-name">Golden<em>Craft</em></span><span class="brand-sub">Minecraft SMP</span></span>
+      </a>
+      <nav class="site-nav" id="site-nav" data-nav aria-label="Основная навигация">
+        <a class="nav-link" href="/">Главная</a>
+        <a class="nav-link" href="/news/">Новости</a>
+        <a class="nav-link" href="/server/" aria-current="page">Сервер</a>
+        <a class="nav-link" href="/donate/">Донат</a>
+        <a class="nav-link" href="/rules/">Правила</a>
+        <a class="nav-link" href="/seasons/">Сезоны</a>
+        <a class="nav-link" href="/mods/">Моды</a>
+        <a class="nav-link" href="/contacts/">Контакты</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-primary btn-sm" href="https://apply.goldencraft.fun" target="_blank" rel="noopener" aria-label="Подключиться"><span>Подключиться</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav" aria-label="Открыть меню">
+          <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <div class="page-hero-main">
+          <nav class="breadcrumbs" aria-label="Хлебные крошки">
+            <a href="/">Главная</a><span>/</span><span>Сервер</span>
+          </nav>
+          <p class="eyebrow">Paper · SMP · Season III</p>
+          <h1 class="page-title">Сервер<span class="dot">.</span></h1>
+          <p class="page-lead">
+            Всё, что нужно знать перед подключением: версия, ядро, формат, слоты и живой статус.
+            IP сервера — <strong style="color:var(--text)">mc.goldencraft.fun</strong>.
+          </p>
+        </div>
+        <aside class="page-hero-aside">
+          <div class="aside-box">
+            <p class="aside-label">IP сервера</p>
+            <div class="flex items-center justify-between gap-3 mt-2">
+              <code class="mono" style="color:var(--gold);font-size:13px;font-weight:600">mc.goldencraft.fun</code>
+              <button class="copy-btn" type="button" data-copy="mc.goldencraft.fun" data-copy-label="IP скопирован: mc.goldencraft.fun" aria-label="Скопировать IP сервера">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              </button>
+            </div>
+            <p class="aside-note">Порт по умолчанию. Вводите адрес в поле «Адрес сервера» Minecraft.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section-tight">
+      <div class="container">
+        <div class="surface card-pad status-panel status" data-server-status data-state="loading" data-reveal>
+          <div class="status-main">
+            <span class="status-dot" aria-hidden="true"></span>
+            <div class="status-copy">
+              <span class="status-label" data-status-label>Проверяем статус…</span>
+              <div class="status-note" data-status-note>Запрос к публичному API mcsrvstat.us</div>
+            </div>
+          </div>
+          <div class="status-actions">
+            <button class="btn btn-secondary btn-sm" type="button" data-status-refresh>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 4v5h-5"/></svg>
+              Обновить
+            </button>
+            <a class="btn btn-primary btn-sm" href="https://apply.goldencraft.fun" target="_blank" rel="noopener">Подать заявку</a>
+          </div>
+        </div>
+        <p class="mt-4" style="color:var(--dim);font-size:11.5px;line-height:1.6">
+          Статус запрашивается в браузере у публичного API. Если источник недоступен, сайт показывает
+          «Статус недоступен» и не подставляет фиктивный онлайн.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">Характеристики</p>
+          <h2 class="section-title">Всё по делу.</h2>
+          <p class="section-desc">Базовые параметры сервера и формат игры. Если чего-то нет в списке — значит, это не опубликовано.</p>
+        </div>
+
+        <div class="grid grid-4 mt-10">
+          <div class="card stat-card" data-reveal>
+            <p class="k">Версия</p>
+            <p class="v">1.21.11</p>
+            <p class="d">Minecraft Java Edition</p>
+          </div>
+          <div class="card stat-card" data-reveal data-reveal-delay="50">
+            <p class="k">Ядро</p>
+            <p class="v">Paper</p>
+            <p class="d">Стабильная серверная платформа</p>
+          </div>
+          <div class="card stat-card" data-reveal data-reveal-delay="100">
+            <p class="k">Формат</p>
+            <p class="v">SMP</p>
+            <p class="d">Выживание с PvP и без приватов</p>
+          </div>
+          <div class="card stat-card" data-reveal data-reveal-delay="150">
+            <p class="k">Слотов</p>
+            <p class="v">30</p>
+            <p class="d">Ограничение состава</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-bordered">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">Правила мира</p>
+          <h2 class="section-title">Никакой страховки.</h2>
+          <p class="section-desc">Эти принципы определяют игру сильнее любых плагинов. Подробные правила — в отдельном разделе.</p>
+        </div>
+
+        <div class="grid grid-3 mt-10">
+          <article class="card feature-card" data-reveal><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z"/><path d="M8 12l3 3 5-6"/></svg></span><h3>Без приватов</h3><p>Нет защищённых территорий. Всё, что построено, можно потерять.</p></article>
+          <article class="card feature-card" data-reveal data-reveal-delay="50"><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l4-1 10-10a2.1 2.1 0 0 0-3-3L5 16l-1 4z"/><path d="M14 6l4 4"/></svg></span><h3>PvP разрешён</h3><p>Сражения возможны в любой точке мира и в любое время.</p></article>
+          <article class="card feature-card" data-reveal data-reveal-delay="100"><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l6-2 9-9a2.8 2.8 0 0 0-4-4l-9 9-2 6z"/><path d="M13 7l4 4"/></svg></span><h3>Гриферство разрешено</h3><p>Разрушение построек — часть SMP, а не нарушение само по себе.</p></article>
+          <article class="card feature-card" data-reveal><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h16v11H4z"/><path d="M4 8l2-4h12l2 4"/><path d="M9 12h6"/></svg></span><h3>Воровство разрешено</h3><p>Открытый сундук — общий сундук. Прячь ресурсы и выбирай соседей.</p></article>
+          <article class="card feature-card" data-reveal data-reveal-delay="50"><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 4v5h-5"/></svg></span><h3>Без вайпов</h3><p>Сезон не обнуляется. История мира остаётся с игроками.</p></article>
+          <article class="card feature-card" data-reveal data-reveal-delay="100"><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v8"/></svg></span><h3>Донат не отменяет правила</h3><p>Поддержка проекта не даёт безнаказанности и не меняет правила.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split">
+        <div class="split-copy" data-reveal>
+          <p class="eyebrow">Механики</p>
+          <h2 class="section-title">Знакомое ядро, живой голос.</h2>
+          <p class="lead">В основе сезона — проверенные механики GoldenCraft и голосовой чат для живого общения.</p>
+          <div class="grid grid-2 mt-8">
+            <div class="card card-pad">
+              <span class="badge gold">S1 &amp; S2</span>
+              <h3 class="mt-4" style="font-size:15px;font-weight:800">Strength SMP</h3>
+              <p class="mt-2" style="color:var(--muted);font-size:12.5px;line-height:1.65">Проверенная механика, знакомая по первым двум сезонам GoldenCraft.</p>
+            </div>
+            <div class="card card-pad">
+              <span class="badge">Voice</span>
+              <h3 class="mt-4" style="font-size:15px;font-weight:800">Simple Voice Chat</h3>
+              <p class="mt-2" style="color:var(--muted);font-size:12.5px;line-height:1.65">Живое общение в игре. Те же правила уважения, что и в текстовом чате.</p>
+            </div>
+          </div>
+          <div class="section-actions">
+            <a class="btn btn-secondary" href="/mods/">Клиентские моды</a>
+            <a class="btn btn-ghost" href="/rules/">Правила проекта</a>
+          </div>
+        </div>
+        <figure class="split-media" data-reveal data-reveal-delay="100">
+          <img src="/assets/img/season-3.svg" alt="Мир GoldenCraft" width="1200" height="800" loading="lazy">
+          <figcaption class="media-caption">Season III · Paper 1.21.11</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section-bordered">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">Подключение</p>
+          <h2 class="section-title">Три шага до игры.</h2>
+          <p class="section-desc">Доступ к серверу — через заявку. Это не формальность: состав ограничен 30 местами.</p>
+        </div>
+        <div class="steps mt-10">
+          <div class="step" data-reveal><span class="step-num">01</span><h3>Подайте заявку</h3><p>Заполните форму на apply.goldencraft.fun и дождитесь решения администрации.</p></div>
+          <div class="step" data-reveal data-reveal-delay="60"><span class="step-num">02</span><h3>Получите одобрение</h3><p>После решения по заявке вам сообщат дальнейшие шаги и доступ к закрытым каналам.</p></div>
+          <div class="step" data-reveal data-reveal-delay="120"><span class="step-num">03</span><h3>Подключитесь</h3><p>Запустите Minecraft 1.21.11 и введите адрес <span class="mono" style="color:var(--gold)">mc.goldencraft.fun</span>.</p></div>
+        </div>
+        <div class="notice mt-8" data-reveal>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 17h.01"/></svg>
+          <div><strong>Пустой сервер в статусе — не ошибка сайта.</strong> Если публичный API сообщает об офлайне, мы показываем офлайн. Проверьте статус позже или уточните у администрации.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container container-narrow">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">Вопросы</p>
+          <h2 class="section-title">Коротко о главном.</h2>
+        </div>
+        <div class="faq mt-8">
+          <details class="faq-item" data-reveal>
+            <summary>Нужны ли моды для входа?<span class="plus" aria-hidden="true"></span></summary>
+            <div class="faq-answer"><p>Базовый клиент Minecraft 1.21.11 подходит для входа. Для голосового чата используется Simple Voice Chat — это клиентский мод. Существующая сборка проекта сохранена в разделе «Моды»; проверьте её версию перед установкой.</p></div>
+          </details>
+          <details class="faq-item" data-reveal>
+            <summary>Можно ли играть с другом?<span class="plus" aria-hidden="true"></span></summary>
+            <div class="faq-answer"><p>Да, если у друга есть одобренная заявка и свободное место. Состав ограничен 30 игроками, поэтому доступ не гарантирован.</p></div>
+          </details>
+          <details class="faq-item" data-reveal>
+            <summary>Что будет, если я потеряю базу?<span class="plus" aria-hidden="true"></span></summary>
+            <div class="faq-answer"><p>Это часть игрового процесса. Приватов нет, гриферство и воровство разрешены. Администрация не восстанавливает потерянные постройки и ресурсы.</p></div>
+          </details>
+          <details class="faq-item" data-reveal>
+            <summary>Как поддерживать сервер?<span class="plus" aria-hidden="true"></span></summary>
+            <div class="faq-answer"><p>На странице «Донат» собраны действующие варианты поддержки и ссылка на DonationAlerts. Донат добровольный и не даёт безнаказанности.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-tight">
+      <div class="container">
+        <div class="cta" data-reveal>
+          <div class="cta-inner">
+            <div>
+              <p class="eyebrow">Server III</p>
+              <h2 class="mt-4">30 мест. Одно решение.</h2>
+              <p>Подайте заявку и проверьте, хватит ли вам свободы, за которую здесь никто не отвечает, кроме вас.</p>
+            </div>
+            <div class="cta-actions">
+              <a class="btn btn-primary btn-lg" href="https://apply.goldencraft.fun" target="_blank" rel="noopener">Подключиться</a>
+              <button class="btn btn-secondary btn-lg" type="button" data-copy="mc.goldencraft.fun" data-copy-label="IP скопирован: mc.goldencraft.fun">Скопировать IP</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a class="brand" href="/">
+            <img class="brand-mark" src="/assets/img/logo-mark.svg" alt="" width="34" height="34">
+            <span class="brand-text"><span class="brand-name">Golden<em>Craft</em></span><span class="brand-sub">Minecraft SMP</span></span>
+          </a>
+          <p>Долгосрочный Minecraft SMP без приватов и страховки. Мир, где решения имеют последствия.</p>
+          <a class="footer-status" href="/server/">
+            <span class="status" data-server-status data-state="loading"><span class="status-dot" aria-hidden="true"></span><span class="status-label" data-status-label>Проверяем…</span></span>
+          </a>
+        </div>
+        <div class="footer-col"><h3>Проект</h3><div class="footer-links"><a href="/">Главная</a><a href="/news/">Новости</a><a href="/seasons/">Сезоны</a><a href="/rules/">Правила</a></div></div>
+        <div class="footer-col"><h3>Сервер</h3><div class="footer-links"><a href="/server/">Сервер</a><a href="/mods/">Моды</a><a href="/donate/">Донат</a><a href="/contacts/">Контакты</a></div></div>
+        <div class="footer-col"><h3>Связь</h3><div class="footer-links"><a href="mailto:supp-goldencraft@outlook.com">supp-goldencraft@outlook.com</a><a href="https://apply.goldencraft.fun" target="_blank" rel="noopener">Сайт заявок</a><a href="https://www.donationalerts.com/r/consor" target="_blank" rel="noopener">DonationAlerts</a></div></div>
+      </div>
+      <div class="footer-bottom">
+        <div class="legal"><span>© <span data-year>2026</span> GoldenCraft</span><span>Не является официальным продуктом Mojang Studios или Microsoft.</span></div>
+        <div class="credit">make by MoDDyDaN × CONSOR</div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" data-toast role="status" aria-live="polite"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span data-toast-text></span></div>
+  <script src="/assets/js/site.js" defer></script>
+</body>
+</html>
